@@ -1,6 +1,6 @@
 # Hi, I'm Motus 👋
 
-I'm 20, a Python developer studying at RTU MIREA. [Message me on Telegram](https://t.me/Kapchonka77)
+I'm 20, a Python developer studying at RTU MIREA. [Message me on Telegram](https://t.me/motusdevop)
 
 ## Projects
 
